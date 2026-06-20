@@ -14,6 +14,7 @@ ENV PATH="/opt/venv/bin:$PATH"
 
 # Build/install dependencies using pyproject.toml
 WORKDIR /build
+COPY pyproject.toml .
 
 RUN pip install --no-cache-dir -U pip setuptools wheel && \
     pip install --no-cache-dir .
