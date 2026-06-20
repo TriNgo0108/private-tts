@@ -5,9 +5,6 @@ This project containerizes the **Supertonic** local text-to-speech (TTS) server 
 ## Project Structure
 
 - `Dockerfile`: Multi-stage Docker build separating compile-time and runtime environments.
-- `pyproject.toml`: Modern Python packaging and dependency management configuration.
-- `.dockerignore`: Excludes host environment artifacts to ensure clean builds and small context sizes.
-
 ---
 
 ## Optimizations for Size and Memory
